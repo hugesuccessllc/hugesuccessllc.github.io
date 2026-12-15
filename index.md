@@ -25,6 +25,7 @@ Hello, world! You might be looking for other things I work on, under the auspice
 * [AHA!](https://takeonme.org), where I run the AHA! CVE Numbering Authority.
 * [The CVE Program](https://cve.org), where I'm on the board.
 * [My GitHub profile](https://github.com/todb), where all my open source software nonsense lives.
+* [HPLovecraft-Unofficial](https://hugesuccess.org/hplovecraft-unofficial/), a mirror of HPLovecraft.com cobbled together after a [NemesIIS](https://nemesIIS.org) attack took it offline.
 * [Podsothoth: A Lovecraft Book Club](https://podsothoth.club), a horror podcast. Not for everyone.
 * [War in Pieces](https://warinpiec.es), a non-horror podcast. Not for anyone.
 
